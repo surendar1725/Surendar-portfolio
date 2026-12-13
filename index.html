@@ -241,7 +241,7 @@ footer a{color:var(--text);display:inline-flex;min-height:44px;align-items:cente
     <a class="me" href="#top">Surendar</a>
     <ul>
       <li><a href="#stack">Full stack</a></li>
-      <li><a href="#calls">Calls</a></li>
+      <li><a href="#calls">Twilio</a></li>
       <li><a href="#quests">Side quests</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#talk">Talk</a></li>
@@ -583,7 +583,7 @@ document.getElementById('questList').innerHTML=QUESTS.map(q=>`<a class="quest" h
 const MAIL='sukumarsurendar@gmail.com',LI='https://www.linkedin.com/in/surendar-s-a8341a14b/',NK='https://www.naukri.com/mnjuser/profile';
 const mailto=(s,b)=>`mailto:${MAIL}?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b)}`;
 const FLOW={
- start:{say:["Hi, Surendar here. Well, the website version.","This is what I know: Node.js, React, Angular and AWS, along with Express.js, SQL, MongoDB, HTML, CSS, Bootstrap and Three.js.","What brings you here?"],opts:[["We’re hiring","hire"],["I need a website","site"],["Call centre help","call"],["Just looking","look"]]},
+ start:{say:["Hi, Surendar here. Well, the website version.","This is what I know: Node.js, React, Angular, AWS and Twilio, along with Express.js, SQL, MongoDB, HTML, CSS, Bootstrap and Three.js.","What brings you here?"],opts:[["We’re hiring","hire"],["I need a website","site"],["Call centre help","call"],["Just looking","look"]]},
  stack:{you:"What do you work with?",say:["Mostly Node.js, React, Angular and AWS.","Around those: Express.js on the server, SQL and MongoDB for data, HTML, CSS and Bootstrap for the screens, and Three.js for the 3D bits, like the room at the top of this page.","The resume has the details."],links:[["Download resume","resume.pdf",1,1]],next:[["We’re hiring","hire"],["Just looking","look"]]},
  hire:{you:"We’re hiring",say:["Thanks for stopping by. I’m open to full stack roles from January, based in Puducherry.","Here’s my resume and where to reach me:"],links:[["Download resume","resume.pdf",1,1],["Email me",mailto("A role at our company","Hi Surendar,\n\nWe saw your portfolio and would like to talk about a role.\n\n")],["LinkedIn",LI],["Naukri",NK]]},
  site:{you:"I need a website",say:["Lovely. Tell me about the place and what people should do when they land on it.","I’ll get back to you soon."],links:[["Email me about it",mailto("A website idea","Hi Surendar,\n\nI'd like a website for:\n\n")],["See the side quests","#quests"]]},
